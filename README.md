@@ -493,6 +493,7 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2076-process-restricted-friend-requests) |
 ## Database
 |  |
 | ------- |
@@ -524,4 +525,8 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
