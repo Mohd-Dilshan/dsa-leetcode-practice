@@ -130,6 +130,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0326-power-of-three](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0342-power-of-four) |
 | [0367-valid-perfect-square](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0367-valid-perfect-square) |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1352-product-of-the-last-k-numbers) |
@@ -251,6 +252,7 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Greedy
 |  |
@@ -321,6 +323,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0367-valid-perfect-square](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0367-valid-perfect-square) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Quicksort
 |  |
@@ -532,4 +535,24 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2076-process-restricted-friend-requests) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
