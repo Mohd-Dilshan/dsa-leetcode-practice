@@ -426,6 +426,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0145-binary-tree-postorder-traversal](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [0543-diameter-of-binary-tree](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0543-diameter-of-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1267-count-servers-that-communicate) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -438,6 +439,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0111-minimum-depth-of-binary-tree](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1267-count-servers-that-communicate](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1267-count-servers-that-communicate) |
 ## Ternary Search
 |  |
@@ -541,6 +543,7 @@ Maintained by me as part of my **DSA learning journey**.
 ## Graph Theory
 |  |
 | ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2076-process-restricted-friend-requests) |
 ## Combinatorics
 |  |
@@ -562,4 +565,12 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1201-ugly-number-iii) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
