@@ -165,6 +165,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0001-two-sum](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0035-search-insert-position) |
 | [0051-n-queens](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0075-sort-colors) |
@@ -338,6 +339,7 @@ Maintained by me as part of my **DSA learning journey**.
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0367-valid-perfect-square) |
