@@ -1,25 +1,32 @@
+
 class Solution {
     public int[] arrayChange(int[] nums, int[][] operations) {
-        HashMap <Integer, Integer> mp = new HashMap<>();
-        for(int i = 0; i<nums.length;  i++) {
-            mp.put(nums[i], i);
-        }
-        for(int i = 0; i<operations.length; i++) {
-            int a = operations[i][0];
-            int b = operations[i][1];
 
-            if(mp.containsKey(a) && !mp.containsKey(b)) {
-                int index = mp.get(a);
-                mp.remove(a);
-                mp.put(b,index);
-            }
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        // Step 1: Store each number with its index
+        for (int i = 0; i < nums.length; i++) {
+            map.put(nums[i], i);
         }
-        int [] ans  = new int[nums.length];
-        for(Map.Entry<Integer, Integer> x : mp.entrySet()) {
-            int val = x.getKey();
-            int index = x.getValue();
-            ans[index] = val;
+
+        // Step 2: Process all operations
+        for (int[] operation : operations) {
+
+            int oldValue = operation[0];
+            int newValue = operation[1];
+
+            // Step 3: Find the index of oldValue
+            int index = map.get(oldValue);
+
+            // Step 4: Update the array
+            nums[index] = newValue;
+
+            // Step 5: Update the HashMap
+            map.remove(oldValue);
+            map.put(newValue, index);
         }
-        return ans;
+
+        // Step 6: Return the updated array
+        return nums;
     }
 }
