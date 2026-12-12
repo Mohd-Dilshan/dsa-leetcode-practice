@@ -123,6 +123,7 @@ Maintained by me as part of my **DSA learning journey**.
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0089-gray-code) |
 | [0231-power-of-two](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0231-power-of-two) |
@@ -360,6 +361,7 @@ Maintained by me as part of my **DSA learning journey**.
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0069-sqrtx) |
 | [0162-find-peak-element](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0367-valid-perfect-square](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0367-valid-perfect-square) |
@@ -647,4 +649,8 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0912-sort-an-array) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
