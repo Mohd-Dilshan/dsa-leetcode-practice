@@ -10,6 +10,6 @@ class Solution {
                 secondMaxElement = Math.abs(nums[i]);
             }
         }
-        return (long)(1L * maxElement * secondMaxElement * 1e5);
+        return 1L * maxElement * secondMaxElement * 100000;
     }
 }
