@@ -206,6 +206,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [1992-find-all-groups-of-farmland](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2097-valid-arrangement-of-pairs) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2295-replace-elements-in-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -517,6 +518,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0094-binary-tree-inorder-traversal](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0145-binary-tree-postorder-traversal) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -598,6 +600,7 @@ Maintained by me as part of my **DSA learning journey**.
 ## Monotonic Stack
 |  |
 | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
