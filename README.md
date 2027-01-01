@@ -408,6 +408,7 @@ Maintained by me as part of my **DSA learning journey**.
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0367-valid-perfect-square) |
 | [0410-split-array-largest-sum](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0410-split-array-largest-sum) |
 | [0704-binary-search](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0704-binary-search) |
@@ -726,4 +727,8 @@ Maintained by me as part of my **DSA learning journey**.
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Mohd-Dilshan/dsa-leetcode-practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
